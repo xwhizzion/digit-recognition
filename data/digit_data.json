@@ -1,0 +1,12 @@
+[
+  {
+    "model": "CNN-1",
+    "epochs": 5,
+    "accuracy": 0.97
+  },
+  {
+    "model": "CNN-2",
+    "epochs": 10,
+    "accuracy": 0.98
+  }
+]
